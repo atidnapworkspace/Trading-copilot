@@ -1,9 +1,9 @@
 # Carga del universo EE.UU.
 
-Corrida: 2026-12-22 18:09 UTC
+Corrida: 2026-12-23 18:05 UTC
 
-- Instrumentos en el universo: 11540 (5689 acciones, 5851 ETFs)
-- Con CIK de la SEC: 5873 (acciones con CIK: 5680 de 5689)
-- Activos en la base (US): 11540
-- Aliases en la base: 23324
-- Desactivados por salir del universo: 5
+- Instrumentos en el universo: 11545 (5688 acciones, 5857 ETFs)
+- Con CIK de la SEC: 5872 (acciones con CIK: 5679 de 5688)
+- Activos en la base (US): 11545
+- Aliases en la base: 23338
+- Desactivados por salir del universo: 2
